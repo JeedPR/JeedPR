@@ -18,8 +18,7 @@ Hello, I’m Jesús Paz. <br>I am a Computer Engineering student at FI UNAM.<br>
 ![](https://streak-stats.demolab.com/?user=JeedPR&theme=gotham&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=JeedPR&theme=gotham&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=JeedPR&limit=5&theme=dark&combine_all_yearly_contributions=true)
