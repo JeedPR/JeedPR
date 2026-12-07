@@ -1,5 +1,11 @@
 # 💫 About Me:
-Hello, I’m Jesús Paz. <br>I am a Computer Engineering student at FI UNAM.<br><br>Areas I am interested in exploring:<br><br>* Data analysis.<br><br>* Software development.<br><br>* 3D modeling.<br><br>* Video game creation.<br><br>I am currently seeking an internship or job opportunity that will allow me to apply my knowledge and gain experience while I complete my university studies.<br><br>I love exploring the intersection of art and technology.
+Hello, I’m Jesús Paz. <br>I am a Computer Engineering student at FI UNAM.<br><br>Areas I am interested in exploring:<br><br>
+* Data analysis<br><br>
+* Software development.<br><br>
+* 3D modeling.<br><br>
+* Video game creation.<br>
+
+<br>I am currently seeking an internship or job opportunity that will allow me to apply my knowledge and gain experience while I complete my university studies.<br><br>I love exploring the intersection of art and technology.
 
 
 ## 🌐 Socials:
